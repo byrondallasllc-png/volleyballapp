@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/volleyballapp/static/css/main.ade76740.css",
+    "main.js": "/volleyballapp/static/js/main.01b11569.js",
+    "index.html": "/volleyballapp/index.html",
+    "main.ade76740.css.map": "/volleyballapp/static/css/main.ade76740.css.map",
+    "main.01b11569.js.map": "/volleyballapp/static/js/main.01b11569.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ade76740.css",
+    "static/js/main.01b11569.js"
+  ]
+}

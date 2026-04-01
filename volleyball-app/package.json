@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Club volleyball tournament planning app for parents",
   "private": true,
+  "homepage": "https://byrondallasllc-png.github.io/volleyballapp",
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
