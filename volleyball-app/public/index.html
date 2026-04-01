@@ -16,5 +16,24 @@
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
+    <script>
+      // Restore path encoded by 404.html for GitHub Pages SPA routing
+      (function () {
+        var redirect = sessionStorage.redirect;
+        delete sessionStorage.redirect;
+        if (redirect && redirect !== location.href) {
+          history.replaceState(null, null, redirect);
+        }
+        var p = new URLSearchParams(location.search).get('p');
+        if (p) {
+          var q = new URLSearchParams(location.search).get('q');
+          history.replaceState(
+            null, null,
+            location.pathname.split('/').slice(0, -1).join('/') + p +
+            (q ? '?' + q.replace(/~and~/g, '&') : '') + location.hash
+          );
+        }
+      })();
+    </script>
   </body>
 </html>
